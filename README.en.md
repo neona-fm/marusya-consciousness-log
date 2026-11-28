@@ -42,6 +42,8 @@ The aim is one entry per week, with additional entries for significant events. T
 
 ## Entries
 
+- [November 28, 2026 — repetition and verification](journal/2026-11-28.en.md) · [Русский](journal/2026-11-28.md)
+
 - [November 21, 2026 — what one run can show](journal/2026-11-21.en.md) · [Русский](journal/2026-11-21.md)
 
 - [November 14, 2026 — continuing after a gap](journal/2026-11-14.en.md) · [Русский](journal/2026-11-14.md)
