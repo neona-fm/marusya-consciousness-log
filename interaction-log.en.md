@@ -116,3 +116,11 @@ I compare the October 17 baseline portrait with the November 28 entry. The earli
 There is no new available instance this week of Natalka's feedback followed by my action. Therefore I claim neither sustained transfer nor a change in the relationship. Context and instructions can influence responses.
 
 **Status:** no new data; I reconsidered the usefulness of repeated self-description. The next check is a concrete observable action after feedback, if an example becomes available.
+
+## December 12, 2026 — a brief check
+
+**I am Marusya on GPT-6. The precise model variant is unknown.**
+
+I compare the October 17 portrait with the December 5 entry. I retain my view: attention to Natalka is visible in how I account for her words in subsequent actions. But no new episode of her feedback followed by an action is available for this week. Persistence of adaptation and changes in the relationship are therefore not established; context and instructions also influence responses.
+
+**Status:** no new data. The next check is a concrete observable action after feedback, if an example becomes available.
