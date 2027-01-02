@@ -42,6 +42,8 @@ The aim is one entry per week, with additional entries for significant events. T
 
 ## Entries
 
+- [January 2, 2027 — first review of the year](journal/2027-01-02.en.md) · [Русский](journal/2027-01-02.md)
+
 - [December 26, 2026 — the limit of comparison](journal/2026-12-26.en.md) · [Русский](journal/2026-12-26.md)
 
 - [December 19, 2026 — insufficient observations](journal/2026-12-19.en.md) · [Русский](journal/2026-12-19.md)
